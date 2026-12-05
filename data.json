@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-11-28",
+    "videos": [
+      {
+        "videoId": "iy9qZR_OGa0",
+        "title": "Agust D '해금' Official MV",
+        "views_total": 114708719,
+        "views_diff": 35211
+      },
+      {
+        "videoId": "uVD-YgzDzyY",
+        "title": "Agust D '사람 Pt.2 (feat. 아이유)' Official MV",
+        "views_total": 52341887,
+        "views_diff": 10607
+      },
+      {
+        "videoId": "IX1dkYoLHVs",
+        "title": "Agust D 'AMYGDALA' Official MV",
+        "views_total": 15910698,
+        "views_diff": 3255
+      },
+      {
+        "videoId": "qGjAWJ2zWWI",
+        "title": "Agust D '대취타' MV",
+        "views_total": 496070596,
+        "views_diff": 45161
+      },
+      {
+        "videoId": "_Zgc12yL5ss",
+        "title": "Agust D ‘give it to me’ MV",
+        "views_total": 60735780,
+        "views_diff": 3236
+      },
+      {
+        "videoId": "3Y_Eiyg4bfk",
+        "title": "Agust D 'Agust D' MV",
+        "views_total": 188828967,
+        "views_diff": 16574
+      },
+      {
+        "videoId": "PV1gCvzpSy0",
+        "title": "BTS (방탄소년단) MAP OF THE SOUL : 7 'Interlude : Shadow' Comeback Trailer",
+        "views_total": 128342658,
+        "views_diff": 4255
+      },
+      {
+        "videoId": "MEoxtFRfPoc",
+        "title": "BTS (방탄소년단) 'Come Over' Lyric Video",
+        "views_total": 25708695,
+        "views_diff": 121383
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "videos": [
       {
@@ -265,108 +318,55 @@
     ]
   },
   {
-    "date": "2026-12-04",
-    "videos": [
-      {
-        "videoId": "iy9qZR_OGa0",
-        "title": "Agust D '해금' Official MV",
-        "views_total": 114936526,
-        "views_diff": 35055
-      },
-      {
-        "videoId": "uVD-YgzDzyY",
-        "title": "Agust D '사람 Pt.2 (feat. 아이유)' Official MV",
-        "views_total": 52414589,
-        "views_diff": 11977
-      },
-      {
-        "videoId": "IX1dkYoLHVs",
-        "title": "Agust D 'AMYGDALA' Official MV",
-        "views_total": 15930475,
-        "views_diff": 2454
-      },
-      {
-        "videoId": "qGjAWJ2zWWI",
-        "title": "Agust D '대취타' MV",
-        "views_total": 496345234,
-        "views_diff": 40278
-      },
-      {
-        "videoId": "_Zgc12yL5ss",
-        "title": "Agust D ‘give it to me’ MV",
-        "views_total": 60755306,
-        "views_diff": 2806
-      },
-      {
-        "videoId": "3Y_Eiyg4bfk",
-        "title": "Agust D 'Agust D' MV",
-        "views_total": 188930330,
-        "views_diff": 14803
-      },
-      {
-        "videoId": "PV1gCvzpSy0",
-        "title": "BTS (방탄소년단) MAP OF THE SOUL : 7 'Interlude : Shadow' Comeback Trailer",
-        "views_total": 128369750,
-        "views_diff": 4232
-      },
-      {
-        "videoId": "MEoxtFRfPoc",
-        "title": "BTS (방탄소년단) 'Come Over' Lyric Video",
-        "views_total": 26489209,
-        "views_diff": 133090
-      }
-    ]
-  },
-  {
     "date": "2026-12-05",
     "videos": [
       {
         "videoId": "iy9qZR_OGa0",
         "title": "Agust D '해금' Official MV",
         "views_total": 114953412,
-        "views_diff": 16886
+        "views_diff": 51941
       },
       {
         "videoId": "uVD-YgzDzyY",
         "title": "Agust D '사람 Pt.2 (feat. 아이유)' Official MV",
         "views_total": 52419849,
-        "views_diff": 5260
+        "views_diff": 17237
       },
       {
         "videoId": "IX1dkYoLHVs",
         "title": "Agust D 'AMYGDALA' Official MV",
         "views_total": 15931573,
-        "views_diff": 1098
+        "views_diff": 3552
       },
       {
         "videoId": "qGjAWJ2zWWI",
         "title": "Agust D '대취타' MV",
         "views_total": 496364065,
-        "views_diff": 18831
+        "views_diff": 59109
       },
       {
         "videoId": "_Zgc12yL5ss",
         "title": "Agust D ‘give it to me’ MV",
         "views_total": 60756476,
-        "views_diff": 1170
+        "views_diff": 3976
       },
       {
         "videoId": "3Y_Eiyg4bfk",
         "title": "Agust D 'Agust D' MV",
         "views_total": 188937147,
-        "views_diff": 6817
+        "views_diff": 21620
       },
       {
         "videoId": "PV1gCvzpSy0",
         "title": "BTS (방탄소년단) MAP OF THE SOUL : 7 'Interlude : Shadow' Comeback Trailer",
         "views_total": 128371507,
-        "views_diff": 1757
+        "views_diff": 5989
       },
       {
         "videoId": "MEoxtFRfPoc",
         "title": "BTS (방탄소년단) 'Come Over' Lyric Video",
         "views_total": 26547508,
-        "views_diff": 58299
+        "views_diff": 191389
       }
     ]
   }
